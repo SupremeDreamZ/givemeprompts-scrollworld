@@ -42,3 +42,7 @@ document.querySelectorAll('.player').forEach(P=>{
 });
 document.querySelectorAll('[data-play]').forEach(b=>b.addEventListener('click',()=>{const o=all.find(o=>o.n===b.dataset.play);o.go();o.V.closest('.player').scrollIntoView({block:'center'})}));
 })();
+(()=>{const near=()=>{q=0;const m=document.getElementById('gmp-player');if(!m)return;const r=m.getBoundingClientRect(),W=Math.max(r.width,330);
+  const hit=[...document.querySelectorAll('.player .deck')].some(d=>{const b=d.getBoundingClientRect();return b.width&&b.bottom>innerHeight-110&&b.top<innerHeight+4&&b.right>innerWidth-W-24});
+  m.classList.toggle('cs-aside',hit)};let q=0;const go=()=>{if(!q)q=requestAnimationFrame(near)};
+addEventListener('scroll',go,{passive:true});addEventListener('resize',go);addEventListener('load',go);[300,1500,4000].forEach(t=>setTimeout(go,t))})();
