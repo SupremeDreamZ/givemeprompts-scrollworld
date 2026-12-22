@@ -26,6 +26,7 @@ The header, menu and footer were copied from the live Lights On page on December
 
 - In `/work/films/`, paste `films-page-cards.html` at the top of the "Launch and product films" grid, before Lights On. Keep the order.
 - Update the count from "9 films" to "14 films".
+- Add the five pages to `data/price_tags.json` as launch films, "From $5,500", and rebuild `/work/all/projects.json` so they get the price chip.
 - Add the same five to `/portfolio/` using that page's own card format. Titles, lines and images are in `films-page-cards.html`.
 
 ## 4. One phone bug to fix sitewide
