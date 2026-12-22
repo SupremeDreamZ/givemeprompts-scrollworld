@@ -1,0 +1,23 @@
+body.csf{--tb:#0a0b10;--tc:#14161f;--tr:rgba(255,255,255,.16);--ts:#cbc6d2;--tp:#dedae3;--th:#fff6ef;--tk:#ff8f6e;--to:#160a08;--tf:radial-gradient(90% 130% at 100% 0,rgba(255,127,92,.24),transparent 60%),radial-gradient(80% 110% at 0 100%,rgba(108,120,255,.24),transparent 60%),#14161f}
+@font-face{font-family:CT;src:url(t.woff2) format("woff2");font-display:swap}
+html:has(body.csf){background:var(--tb)}
+body.csf{background:var(--tb)!important;overflow-x:clip;--hub-ink:var(--tc);--hub-card:var(--tc);--hub-card-2:var(--tc);--gmp-rule:var(--tr);--gmp-soft:var(--ts)}
+.csf main{background:none!important}
+.csf .hub-shell{position:relative;isolation:isolate}
+.csf .case-hero,.csf #second{position:relative}
+.csf .case-hero::before,.csf #second::before,.csf .case-hero::after{content:"";position:absolute;z-index:-1;left:50%;width:100vw;transform:translateX(-50%);pointer-events:none}
+.csf .hub-h1,.csf .case-sec h2,.csf .hub-h2,.csf .hub-card__title{font-family:CT,var(--sw-font-display);font-weight:400;text-transform:none;letter-spacing:0}
+.csf .hub-h1{line-height:.98;overflow-wrap:normal;text-wrap:balance}
+.csf .case-sec h2{line-height:1.05;color:var(--th);font-size:clamp(1.9rem,3.6vw,3.1rem)}.csf .hub-h2{line-height:1.02;color:var(--th)}
+.csf .hub-kicker{color:var(--tk)}
+.csf .case-sec p,.csf .case-sec li,.csf .funnel li{color:var(--tp)}.csf .case-sec li::marker{color:var(--tk)}.csf .funnel li::before{background:var(--tk)}
+.csf .case-sec--limits{border-color:var(--tk)!important}
+.csf .funnel{border-color:var(--tr);background:var(--tf)}
+.csf .funnel__price b,.csf .funnel__step a,.csf .hub-card__links a{color:var(--tk)!important}
+.csf a.hub-btn--solid,.csf a.hub-btn--solid:hover{background:var(--tk)!important;border-color:var(--tk)!important;color:var(--to)!important}
+.csf #second{border-top:0}
+
+.csf .case-hero::before{top:-60px;bottom:-220px;background:url(wave.webp) 50% 0/cover;-webkit-mask-image:linear-gradient(#000 66%,transparent);mask-image:linear-gradient(#000 66%,transparent)}
+.csf .hub-h1{letter-spacing:-.035em;text-shadow:0 0 60px rgba(120,130,255,.5)}.csf .case-sec h2,.csf .hub-h2{letter-spacing:-.025em}
+.csf .case-media{border-radius:22px;box-shadow:0 0 120px -10px rgba(108,120,255,.55)}
+.csf #second::before{inset-block:-30px;background:linear-gradient(90deg,rgba(10,11,16,.72),rgba(10,11,16,.2) 70%),url(dust.webp) 50%/cover;-webkit-mask-image:linear-gradient(transparent,#000 24%,#000 78%,transparent);mask-image:linear-gradient(transparent,#000 24%,#000 78%,transparent)}

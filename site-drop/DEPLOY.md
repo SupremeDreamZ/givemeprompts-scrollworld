@@ -20,7 +20,7 @@ These pages are unlisted. Do not add them to the building page's list and do not
 
     cd site-drop && ./install.sh /path/to/building-root /path/to/main-site-root
 
-The header, menu and footer were copied from the live Lights On page on December 21, 2026. If the site builds those from a template, use the template's current version and keep the page body.
+The header, menu and footer were copied from the live Lights On page on December 21, 2026. If the site builds those from a template, use the template's current version and keep the page body, the `csf` classes on `<body>` and the `theme.css` link in the head. Each case study has its own look on purpose. Do not move them back to the plain black style.
 
 ## 3. Cards on the films page
 

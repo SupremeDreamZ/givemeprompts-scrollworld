@@ -1,31 +1,47 @@
+@font-face{font-family:S;src:url(s.woff2) format("woff2");font-style:italic;font-display:swap}
+:root{--bg:#0c1932;--ink:#efe6cf;--sub:#aeb6c9;--acc:#a45cf0;--on:#fff}
 @font-face{font-family:T;src:url(t.woff2) format("woff2");font-display:swap}
 @font-face{font-family:B;src:url(../body.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--bg:#f2ede2;--ink:#10214f;--sub:#4c587c;--acc:#8a3fd0;--on:#fff;--card:#fbf8f1}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--ink);font:400 18px/1.5 B,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-main{max-width:1180px;margin:0 auto;padding:clamp(28px,5vw,64px) max(18px,env(safe-area-inset-left)) 72px}
-.top{font-weight:600;color:var(--sub);font-size:16px}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font:400 18px/1.5 B,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding-inline:max(18px,env(safe-area-inset-left))}
+.top{font-weight:600;font-size:16px;color:var(--sub)}
 h1,h2{font-family:T,B,sans-serif;font-weight:400;line-height:1.02;text-wrap:balance}
-h1{font-size:clamp(44px,9vw,104px);margin:.22em 0 .2em}
-h2{font-size:clamp(32px,5vw,56px);margin-bottom:.25em}
-p{max-width:36em;text-wrap:pretty}
+h1{font-size:clamp(46px,9.4vw,118px);margin:.18em 0 .2em}
+h2{font-size:clamp(34px,5vw,60px);margin-bottom:.25em}
+p{max-width:34em;text-wrap:pretty}
 .meta{color:var(--sub);font-size:16px;margin-top:6px}
-.v{position:relative;display:block;margin:26px 0 0;border-radius:14px;overflow:hidden;aspect-ratio:16/9}
+.v{position:relative;display:block;margin:28px 0 0;border-radius:14px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 30px 80px -20px rgba(0,0,0,.55)}
 .v video{width:100%;height:100%;display:block;object-fit:cover}.v.on video{object-fit:contain;background:#000}
 .pb{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:clamp(14px,2vw,26px)}
-.pb i{display:flex;align-items:center;gap:12px;background:var(--acc);color:var(--on);font:600 18px/1 B,sans-serif;padding:17px 26px 17px 22px;border-radius:99px;box-shadow:0 6px 22px rgba(0,0,0,.28);transform-origin:100% 100%;transition:transform .2s}
-.pb:hover i{transform:scale(1.05)}.pb:focus-visible{outline:3px solid var(--acc);outline-offset:-6px;border-radius:14px}
-.pb svg{width:16px;height:18px;fill:currentColor}
-.v.on .pb{display:none}
-.two{margin-top:clamp(56px,9vw,110px);display:grid;grid-template-columns:5fr 7fr;gap:clamp(22px,4vw,56px);align-items:center}
-.two .v{margin:0}
-.end{margin-top:clamp(56px,9vw,110px);background:var(--card);border-radius:18px;padding:clamp(24px,4vw,44px)}
-.end p{font-size:clamp(20px,2.4vw,27px);line-height:1.35}
-.end a.go{display:inline-block;margin-top:22px;background:var(--acc);color:var(--on);text-decoration:none;font-weight:600;padding:15px 24px;border-radius:99px}
-.end a.go:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-footer{margin-top:34px;color:var(--sub);font-size:15px}footer a{color:inherit}
-@media(max-width:700px){
- .two{grid-template-columns:1fr}.two .v{order:2}
- .v{aspect-ratio:9/16;max-height:82svh;margin-inline:auto}
-}
-@media(prefers-reduced-motion:reduce){.pb i{transition:none}}
+.pb i{display:flex;align-items:center;gap:12px;background:var(--acc);color:var(--on);font:600 18px/1 B,sans-serif;padding:17px 26px 17px 22px;border-radius:99px;box-shadow:0 6px 22px rgba(0,0,0,.35);transform-origin:100% 100%;transition:transform .2s}
+.pb:hover i{transform:scale(1.06)}.pb:focus-visible{outline:3px solid var(--acc);outline-offset:-6px;border-radius:14px}
+.pb svg{width:16px;height:18px;fill:currentColor}.v.on .pb{display:none}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.hero,.sec,.end{position:relative}
+.sec{padding-block:clamp(64px,10vw,140px)}
+.two{display:grid;grid-template-columns:5fr 7fr;gap:clamp(22px,4vw,56px);align-items:center}.two .v{margin:0}
+.end p.big{font-size:clamp(23px,3vw,36px);line-height:1.28;font-weight:600;max-width:24em}
+.go{display:inline-block;margin-top:24px;background:var(--acc);color:var(--on);text-decoration:none;font-weight:600;padding:17px 28px;border-radius:99px;transition:transform .2s}
+.go:hover{transform:translateY(-2px)}.go:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+footer{font-size:15px;padding-top:30px}footer a{color:inherit}
+@media(max-width:700px){.two{grid-template-columns:1fr}.two .v{order:2}.v{aspect-ratio:9/16;max-height:82svh;margin-inline:auto}}
+@media(prefers-reduced-motion:reduce){.pb i,.go{transition:none}.spin{animation:none!important}}
+
+body{background:#0c1932}
+body::before{content:"";position:fixed;inset:0;background:url(art/hall.webp) center/cover;opacity:.3;mix-blend-mode:luminosity}
+body::after{content:"";position:fixed;inset:0;background:radial-gradient(90% 70% at 50% 30%,rgba(12,25,50,.35),#0c1932)}
+main{position:relative;z-index:1;margin:clamp(8px,1.4vw,22px);border:clamp(26px,4.6vw,66px) solid transparent;border-image:url(art/border.webp) 95 round}
+.in{padding-inline:clamp(4px,3vw,46px)}
+.hero{padding-top:clamp(18px,3vw,40px)}
+h1,h2{letter-spacing:.01em;background:repeating-linear-gradient(#f4ecd6 0 3px,#cfc6ae 3px 4px);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{max-width:6.2em}.hero .in{min-height:0}
+.seal{position:absolute;right:clamp(0px,3vw,46px);top:clamp(20px,4vw,58px);width:clamp(120px,21vw,280px);aspect-ratio:1;display:grid;place-items:center;font:400 clamp(44px,7vw,92px)/1 T,serif;color:#efe6cf}
+.spin{position:absolute;inset:0;background:url(art/seal.svg) center/contain no-repeat;animation:s 90s linear infinite}@keyframes s{to{transform:rotate(1turn)}}
+.v{border-radius:0;outline:1px solid rgba(239,230,207,.55);outline-offset:7px;margin-top:36px}
+.pb i,.go{border-radius:4px}
+.end{padding-bottom:clamp(24px,4vw,54px);border-top:1px solid rgba(239,230,207,.35);padding-top:clamp(28px,4vw,54px)}
+.end p.big{font:italic 400 clamp(25px,3.2vw,40px)/1.28 S,Georgia,serif;max-width:22em}
+footer{color:var(--sub)}
+@media(max-width:700px){.seal{position:relative;right:auto;top:auto;margin:14px 0 -4px;width:112px;font-size:42px}.v{max-height:none}.two .v{margin:8px 0}}

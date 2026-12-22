@@ -1,0 +1,26 @@
+body.csf{--tb:#0b1f09;--tc:#123010;--tr:rgba(141,240,78,.24);--ts:#cdeebb;--tp:#def5d0;--th:#8df04e;--tk:#8df04e;--to:#0b2606;--tf:linear-gradient(120deg,#1d4a16,#123010)}
+@font-face{font-family:CT;src:url(t.woff2) format("woff2");font-display:swap}
+html:has(body.csf){background:var(--tb)}
+body.csf{background:var(--tb)!important;overflow-x:clip;--hub-ink:var(--tc);--hub-card:var(--tc);--hub-card-2:var(--tc);--gmp-rule:var(--tr);--gmp-soft:var(--ts)}
+.csf main{background:none!important}
+.csf .hub-shell{position:relative;isolation:isolate}
+.csf .case-hero,.csf #second{position:relative}
+.csf .case-hero::before,.csf #second::before,.csf .case-hero::after{content:"";position:absolute;z-index:-1;left:50%;width:100vw;transform:translateX(-50%);pointer-events:none}
+.csf .hub-h1,.csf .case-sec h2,.csf .hub-h2,.csf .hub-card__title{font-family:CT,var(--sw-font-display);font-weight:400;text-transform:none;letter-spacing:0}
+.csf .hub-h1{line-height:.98;overflow-wrap:normal;text-wrap:balance}
+.csf .case-sec h2{line-height:1.05;color:var(--th);font-size:clamp(1.9rem,3.6vw,3.1rem)}.csf .hub-h2{line-height:1.02;color:var(--th)}
+.csf .hub-kicker{color:var(--tk)}
+.csf .case-sec p,.csf .case-sec li,.csf .funnel li{color:var(--tp)}.csf .case-sec li::marker{color:var(--tk)}.csf .funnel li::before{background:var(--tk)}
+.csf .case-sec--limits{border-color:var(--tk)!important}
+.csf .funnel{border-color:var(--tr);background:var(--tf)}
+.csf .funnel__price b,.csf .funnel__step a,.csf .hub-card__links a{color:var(--tk)!important}
+.csf a.hub-btn--solid,.csf a.hub-btn--solid:hover{background:var(--tk)!important;border-color:var(--tk)!important;color:var(--to)!important}
+.csf #second{border-top:0}
+
+.csf .case-hero{padding-bottom:clamp(120px,15vw,230px)}
+.csf .case-hero::before{top:-70px;bottom:clamp(60px,9vw,140px);background:linear-gradient(transparent 58%,#74cd3b 97%),url(slime.webp) 50%/cover}
+.csf .case-hero::after{height:clamp(130px,14vw,220px);bottom:clamp(-72px,-4.8vw,-60px);background:url(drip.webp) 50% 0/auto 100% repeat-x}
+.csf .case-hero .hub-h1{color:#0a2405;text-shadow:0 2px 0 rgba(230,255,205,.7)}
+.csf .case-hero .hub-dek,.csf .case-hero .hub-crumbs,.csf .case-hero .hub-crumbs *{color:#0f2f08!important}.csf .case-hero .hub-kicker{color:#0f3a06}
+.csf .case-hero a.hub-btn--solid,.csf .case-hero a.hub-btn--solid:hover{background:#0a2405!important;border-color:#0a2405!important;color:#c9ff9f!important}
+.csf .case-hero .case-media{box-shadow:0 34px 70px -24px rgba(5,30,0,.75)}

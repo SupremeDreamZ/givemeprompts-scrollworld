@@ -1,0 +1,24 @@
+body.csf{--tb:#13133f;--tc:#1c1c55;--tr:rgba(214,211,255,.24);--ts:#dcd9ff;--tp:#e4e1ff;--th:#ffe08a;--tk:#f7cd4d;--to:#1b1a4b;--tf:linear-gradient(120deg,#2a2674,#1c1c55)}
+@font-face{font-family:CT;src:url(t.woff2) format("woff2");font-display:swap}
+html:has(body.csf){background:var(--tb)}
+body.csf{background:var(--tb)!important;overflow-x:clip;--hub-ink:var(--tc);--hub-card:var(--tc);--hub-card-2:var(--tc);--gmp-rule:var(--tr);--gmp-soft:var(--ts)}
+.csf main{background:none!important}
+.csf .hub-shell{position:relative;isolation:isolate}
+.csf .case-hero,.csf #second{position:relative}
+.csf .case-hero::before,.csf #second::before,.csf .case-hero::after{content:"";position:absolute;z-index:-1;left:50%;width:100vw;transform:translateX(-50%);pointer-events:none}
+.csf .hub-h1,.csf .case-sec h2,.csf .hub-h2,.csf .hub-card__title{font-family:CT,var(--sw-font-display);font-weight:400;text-transform:none;letter-spacing:0}
+.csf .hub-h1{line-height:.98;overflow-wrap:normal;text-wrap:balance}
+.csf .case-sec h2{line-height:1.05;color:var(--th);font-size:clamp(1.9rem,3.6vw,3.1rem)}.csf .hub-h2{line-height:1.02;color:var(--th)}
+.csf .hub-kicker{color:var(--tk)}
+.csf .case-sec p,.csf .case-sec li,.csf .funnel li{color:var(--tp)}.csf .case-sec li::marker{color:var(--tk)}.csf .funnel li::before{background:var(--tk)}
+.csf .case-sec--limits{border-color:var(--tk)!important}
+.csf .funnel{border-color:var(--tr);background:var(--tf)}
+.csf .funnel__price b,.csf .funnel__step a,.csf .hub-card__links a{color:var(--tk)!important}
+.csf a.hub-btn--solid,.csf a.hub-btn--solid:hover{background:var(--tk)!important;border-color:var(--tk)!important;color:var(--to)!important}
+.csf #second{border-top:0}
+
+.csf .case-hero::before{top:-60px;bottom:-190px;background:linear-gradient(100deg,rgba(19,19,63,.78),rgba(19,19,63,.12) 66%),url(sky.webp) 50% 0/cover;-webkit-mask-image:linear-gradient(#000 58%,transparent);mask-image:linear-gradient(#000 58%,transparent)}
+.csf .hub-h1{color:#ffe9a6;font-size:clamp(5rem,11vw,10.5rem);line-height:.88;text-shadow:0 3px 0 rgba(20,20,80,.55),0 12px 40px rgba(10,10,60,.6)}
+.csf .hub-dek{color:#fff6d8;text-shadow:0 1px 10px rgba(12,12,60,.8)}
+.csf #second::before{inset-block:-20px;background:linear-gradient(var(--tb),rgba(19,19,63,.3) 24%,rgba(19,19,63,.3) 76%,var(--tb)),url(sky2.webp) 50%/cover}
+.csf .case-media{border:9px solid #c79a3a;border-image:linear-gradient(135deg,#f6dc8b,#a8741d 30%,#f3d27a 52%,#8d5c12 74%,#f0cf78) 1;border-radius:0}
