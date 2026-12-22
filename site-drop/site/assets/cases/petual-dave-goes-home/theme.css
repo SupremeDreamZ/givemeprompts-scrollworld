@@ -1,5 +1,5 @@
 body.csf{--tb:#0c1932;--tc:#12223f;--tr:rgba(239,230,207,.3);--ts:#d6d3c8;--tp:#e6dfcd;--th:#efe6cf;--tk:#c08cff;--to:#170a2b;--tf:#12223f}
-@font-face{font-family:CT;src:url(t.woff2) format("woff2");font-display:swap}
+@font-face{font-family:CT;src:url(t.woff2?v=2) format("woff2");font-display:swap}
 html:has(body.csf){background:var(--tb)}
 body.csf{background:var(--tb)!important;overflow-x:clip;--hub-ink:var(--tc);--hub-card:var(--tc);--hub-card-2:var(--tc);--gmp-rule:var(--tr);--gmp-soft:var(--ts)}
 .csf main{background:none!important}

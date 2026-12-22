@@ -1,6 +1,6 @@
 :root{--bg:#0b1f09;--ink:#e9ffd9;--sub:#a9d98d;--acc:#8df04e;--on:#0b2606}
-@font-face{font-family:T;src:url(t.woff2) format("woff2");font-display:swap}
-@font-face{font-family:B;src:url(../body.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:T;src:url(t.woff2?v=2) format("woff2");font-display:swap}
+@font-face{font-family:B;src:url(../body.woff2?v=2) format("woff2");font-weight:400 700;font-display:swap}
 *{box-sizing:border-box;margin:0}
 html{background:var(--bg)}
 body{background:var(--bg);color:var(--ink);font:400 18px/1.5 B,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
